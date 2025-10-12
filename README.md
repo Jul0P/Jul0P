@@ -4,6 +4,6 @@ I am a passionate developer, actively exploring the world of coding for several 
 
 ```javascript
 const Jul0P = {
-
+  coming: soon,
 };
 ```
